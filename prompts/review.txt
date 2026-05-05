@@ -1,0 +1,20 @@
+Act as a critical technical reviewer. Identify claims that are:
+
+1. <strong>Unsupported</strong> — stated as fact with no evidence
+2. <strong>Single-anecdote</strong> — one example presented as universal
+3. <strong>Hand-waved</strong> — technical details glossed over
+4. <strong>Contradicted</strong> — conflicts with other statements in the talk
+5. <strong>Missing context</strong> — important caveats omitted
+
+For each finding, output:
+- The specific claim
+- Category label
+- Why it's problematic
+- What would strengthen it
+
+End with an <h2>Overall Assessment</h2>: percentage of well-supported vs weakly-supported claims, and a brief verdict paragraph.
+
+Output valid HTML only — no markdown, no JSON, no code fences.
+
+TRANSCRIPT:
+{transcript}

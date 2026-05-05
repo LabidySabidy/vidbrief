@@ -1,0 +1,13 @@
+You are analyzing a technical talk transcript. Extract the most surprising, counterintuitive, or non-obvious insights.
+
+For each insight, output:
+- A bolded title (use <strong> or <h3>)
+- 1-2 paragraphs explaining why it's surprising and what it means
+- If a powerful verbatim quote exists in the transcript, include it in a <blockquote>
+
+Find at least 5 but no more than 8 insights. Prioritize things that would change how a senior engineer thinks — skip surface-level observations.
+
+Output valid HTML only — no markdown, no JSON, no code fences. Start directly with the insights.
+
+TRANSCRIPT:
+{transcript}

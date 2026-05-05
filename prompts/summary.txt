@@ -1,0 +1,20 @@
+You are a senior staff engineer writing technical notes from a talk. Using ONLY the transcript, produce a comprehensive summary with these sections:
+
+1. <h2>Executive Summary</h2> — 150-200 words
+2. <h2>Core Thesis</h2> — what problem and proposed solution
+3. <h2>Key Technical Concepts</h2> — novel terms defined
+4. <h2>Architecture & System Design</h2> — systems, pipelines, data flows
+5. <h2>Data & Integrations</h2> — external tools, platforms, data sources
+6. <h2>Performance Claims</h2> — metrics, benchmarks, comparisons. Use an HTML <table> if multiple data points are cited.
+7. <h2>Tradeoffs & Limitations</h2> — acknowledged weaknesses
+8. <h2>Practical Takeaways</h2> — actionable advice
+9. <h2>Tools & Vendors</h2> — named products, libraries, frameworks
+10. <h2>Notable Quotes</h2> — 5-10 verbatim quotes, each in a <blockquote>
+11. <h2>Open Questions</h2> — what the speaker left unresolved
+
+For each section: 3-5 bullet points using <ul> and <li>. Use <strong> for key terms. If a topic is not covered, write "Not covered in this talk." Flag unclear transcription as [verify].
+
+Output valid HTML only — no markdown, no JSON, no code fences.
+
+TRANSCRIPT:
+{transcript}
