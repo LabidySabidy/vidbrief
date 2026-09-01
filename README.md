@@ -19,7 +19,7 @@ python vidbrief.py https://youtu.be/5ID22ACI7IM
 
 ```bash
 # 1. Clone
-git clone https://github.com/your-username/vidbrief.git
+git clone https://github.com/LabidySabidy/vidbrief.git
 cd vidbrief
 
 # 2. Install dependencies
@@ -58,4 +58,4 @@ generated-reports/       # Output directory (auto-created)
 
 ## Example output
 
-[Example report](https://example.com/sample-report.pdf)
+Reports are written to `generated-reports/<video-title>.pdf`. No hosted sample — run it on any captioned video to generate one.
